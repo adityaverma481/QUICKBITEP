@@ -8,7 +8,7 @@ A full-stack food ordering web application built with **Node.js, Express, MySQL*
 
 - 🏠 **Dynamic Homepage** — Animated burger hero, scroll-assembled layers, mango shake "tapakta hua" drip animation
 - 🍽️ **Menu Page** — Browse all food items with category filters & pagination
-- 🛒 **Cart System** — Add/remove items, apply promo codes (QUICKBITE50, FAHAD20, MANGO15)
+- 🛒 **Cart System** — Add/remove items, apply promo codes (QUICKBITE50, ADITYA20, MANGO15)
 - 📦 **Order Management** — Place & track orders with real-time status
 - 👤 **User Auth** — Register, login with JWT-based session management
 - 🔐 **Admin Dashboard** — Full CRUD for menu items, categories, users, and orders
