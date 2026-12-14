@@ -1,6 +1,6 @@
 // ==========================================
 // QuickBite - Orders Page Logic (Redesign 5.5)
-// Developer: Mohd Fahad
+// Developer: Aditya Verma
 // ==========================================
 
 document.addEventListener('DOMContentLoaded', () => {
