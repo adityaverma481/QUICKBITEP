@@ -199,9 +199,9 @@ window.addEventListener('scroll', () => {
 document.addEventListener('DOMContentLoaded', () => {
   updateCartBadge();
 
-  // Footer year 2024
+  // Footer year 2026
   document.querySelectorAll('.footer-year').forEach(el => {
-    el.textContent = '2024';
+    el.textContent = '2026';
   });
 
   // Hero location search — press Enter to go to menu
