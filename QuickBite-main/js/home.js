@@ -1,6 +1,6 @@
 // ==========================================
 // QuickBite - Home Page Script
-// Developer: Mohd Fahad
+// Developer: Aditya Verma
 // ==========================================
 
 document.addEventListener('DOMContentLoaded', () => {
