@@ -42,9 +42,9 @@ async function syncRailwayDB() {
 
   // 2. Users to sync
   const usersToSync = [
-    { name: 'Suraj',      email: 'suraj@example.com',   password: 'suraj@123', role: 'customer' },
-    { name: 'Mohd Fahad', email: 'fahad@example.com',   password: 'fahad@123', role: 'customer' },
-    { name: 'TestUser',   email: 'testuser@gmail.com',  password: 'test@123',  role: 'customer' },
+    { name: 'Annu',      email: 'annu@example.com',   password: 'annu@123', role: 'customer' },
+    { name: 'Bhoomi', email: 'bhoomi@example.com',   password: 'bhoomi@123', role: 'customer' },
+    { name: 'dipali',   email: 'dipali@gmail.com',  password: 'dipali@123',  role: 'customer' },
   ];
 
   console.log('\n🔄 Syncing users to Railway Cloud DB...');
