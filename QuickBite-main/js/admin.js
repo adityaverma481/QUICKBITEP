@@ -952,7 +952,7 @@ function resetDefaultMenu() {
 function getStoredPromos() {
   return JSON.parse(localStorage.getItem('quickbite_promos')) || {
     'QUICKBITE50': { pct: 50, active: true },
-    'FAHAD20':     { pct: 20, active: true },
+    'ADITYA20':     { pct: 20, active: true },
     'NEWUSER':     { pct: 15, active: true },
     'SAVE10':      { pct: 10, active: true }
   };
