@@ -237,7 +237,7 @@ async function applySidebarPromo() {
       'WELCOME20': { pct: 20 },
       'QUICK50': { pct: 50 },
       'QUICKBITE50': { pct: 50 },
-      'FAHAD20': { pct: 20 },
+      'ADITYA20': { pct: 20 },
       'NEWUSER': { pct: 15 },
       'FESTIVE100': { pct: 15 }
     };
