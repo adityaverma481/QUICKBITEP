@@ -27,54 +27,6 @@ A full-stack food ordering web application built with **Node.js, Express, MySQL*
 
 ---
 
-## ⚙️ Setup & Installation
-
-### 1. Clone the Repository
-```bash
-git clone https://github.com/MohdFahad07/QuickBite.git
-cd QuickBite
-```
-
-### 2. Install Dependencies
-```bash
-npm install
-```
-
-### 3. Configure Environment Variables
-Create a `.env` file in the root directory:
-```env
-DB_HOST=localhost
-DB_USER=root
-DB_PASSWORD=your_mysql_password
-DB_NAME=quickbite_db
-JWT_SECRET=your_secret_key_here
-PORT=5000
-```
-
-### 4. Set Up the Database
-Make sure MySQL is running, then:
-```bash
-node db/setup.js
-```
-
-### 5. Start the Server
-```bash
-node server.js
-```
-
-Open your browser and go to: **http://localhost:5000**
-
----
-
-## 🔑 Default Admin Access
-
-| Field    | Value                     |
-|----------|---------------------------|
-| Username | `admin123`                |
-| Password | `admin@123`               |
-
----
-
 ## 📁 Project Structure
 
 ```
