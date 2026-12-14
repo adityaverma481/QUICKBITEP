@@ -7,8 +7,8 @@ document.addEventListener('DOMContentLoaded', () => {
   injectAuthModalHTML();
   initNavbarAuth();
 
-  // Enforce Copyright Year 2024 across all pages
-  document.querySelectorAll('.footer-year').forEach(el => el.textContent = '2024');
+  // Enforce Copyright Year 2026 across all pages
+  document.querySelectorAll('.footer-year').forEach(el => el.textContent = '2026');
 
   // Listen for auth state changes
   window.addEventListener('authStateChanged', () => {
