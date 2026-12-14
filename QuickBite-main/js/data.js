@@ -1,6 +1,6 @@
 // ==========================================
 // QuickBite - Menu Data (with real images)
-// Developer: Mohd Fahad
+// Developer: Aditya Verma
 // ==========================================
 
 const CATEGORIES = [
