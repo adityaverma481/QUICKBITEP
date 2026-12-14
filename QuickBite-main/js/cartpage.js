@@ -1,6 +1,6 @@
 // ==========================================
 // QuickBite - Cart Page Logic
-// Developer: Mohd Fahad
+// Developer: Aditya Verma
 // ==========================================
 
 let discount = 0;
@@ -154,7 +154,7 @@ function renderCartPage() {
       <div class="cart-promo-box">
         <label><i class="fas fa-ticket"></i> Have a Promo Code?</label>
         <div class="promo-input-row">
-          <input type="text" id="sidebarPromoCode" placeholder="e.g. QUICKBITE50" value="${discount > 0 ? (discount === 0.5 ? 'QUICKBITE50' : discount === 0.2 ? 'FAHAD20' : 'NEWUSER') : ''}"/>
+          <input type="text" id="sidebarPromoCode" placeholder="e.g. QUICKBITE50" value="${discount > 0 ? (discount === 0.5 ? 'QUICKBITE50' : discount === 0.2 ? 'ADITYA20' : 'NEWUSER') : ''}"/>
           <button type="button" onclick="applySidebarPromo()" class="btn-apply-promo">Apply</button>
         </div>
         <div id="sidebarPromoMsg" class="sidebar-promo-msg ${discount > 0 ? 'success' : ''}">
