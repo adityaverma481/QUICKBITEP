@@ -88,11 +88,11 @@ function injectAuthModalHTML() {
       <form id="signupForm" onsubmit="handleSignupSubmit(event)" class="auth-form-panel">
         <div class="auth-field-group">
           <label><i class="fas fa-user"></i> Full Name</label>
-          <input type="text" id="signupName" placeholder="e.g. Mohd Fahad" required autocomplete="name" />
+          <input type="text" id="signupName" placeholder="e.g. Aditya Verma" required autocomplete="name" />
         </div>
         <div class="auth-field-group">
           <label><i class="fas fa-envelope"></i> Email Address</label>
-          <input type="email" id="signupEmail" placeholder="e.g. fahad@example.com" required autocomplete="email" />
+          <input type="email" id="signupEmail" placeholder="e.g. aditya@example.com" required autocomplete="email" />
         </div>
         <div class="auth-field-group">
           <label><i class="fas fa-lock"></i> Password (min 6 characters)</label>
@@ -100,7 +100,7 @@ function injectAuthModalHTML() {
         </div>
         <div class="auth-field-group">
           <label><i class="fas fa-phone"></i> Mobile Phone</label>
-          <input type="tel" id="signupPhone" placeholder="+91 98765 43210" autocomplete="tel" />
+          <input type="tel" id="signupPhone" placeholder="+91 9336272051" autocomplete="tel" />
         </div>
         <div class="auth-field-group">
           <label><i class="fas fa-location-dot"></i> Delivery Address</label>
