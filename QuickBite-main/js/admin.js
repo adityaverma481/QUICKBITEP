@@ -1,6 +1,6 @@
 // ==========================================
 // QuickBite - Admin Dashboard Logic (Master Version)
-// Developer: Mohd Fahad
+// Developer: Aditya Verma
 // ==========================================
 
 let activeOrderFilter = 'all';
