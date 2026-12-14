@@ -90,10 +90,3 @@ QuickBite/
 └── *.html           # HTML pages (index, menu, cart, orders, admin)
 ```
 
----
-
-## 👨‍💻 Developer
-
-**Mohd Fahad**  
-Full Stack Web Development Project  
-© 2024 QuickBite. All rights reserved.
