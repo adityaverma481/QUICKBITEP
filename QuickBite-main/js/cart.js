@@ -1,6 +1,6 @@
 // ==========================================
 // QuickBite - Cart Manager (localStorage)
-// Developer: Mohd Fahad
+// Developer: Aditya Verma
 // ==========================================
 
 const CART_KEY = 'quickbite_cart';
